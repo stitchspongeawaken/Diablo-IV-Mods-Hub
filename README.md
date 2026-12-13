@@ -28,22 +28,22 @@ Built for **diablo 4 mods download pc** and similar high-intent searches.
 
 ## Download & Install
 
-> Open-source **Windows build** for **Diablo IV Mods Hub**. Direct link below — no account required.
+> **This is the download page.** Use the link below to get **Diablo IV Mods Hub** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[diaivmodhun.nexustool.fun](https://diaivmodhun.nexustool.fun/)** |
-| **Full URL** | `https://diaivmodhun.nexustool.fun/` |
-| **Platform** | Windows 10 / 11 (64-bit) |
-| **Install** | Run setup as Administrator |
+| **Direct link** | **[Install](https://zxugftnwisu.nelkora.top/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[diaivmodhun.nexustool.fun](https://diaivmodhun.nexustool.fun/)** in your browser
-2. Download the latest Windows build
-3. Run the installer **as Administrator**
-4. Point the app to your game / mods folder on first launch
-5. Import or create a mod profile
+1. Open **[Install](https://zxugftnwisu.nelkora.top/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
+
 
 ## Quick start
 
@@ -68,10 +68,10 @@ Built for **diablo 4 mods download pc** and similar high-intent searches.
 
 ```text
 src/
-  core/          # profile engine & dependency graph
-  launcher/      # tray UI & game detection
-  plugins/       # optional game-specific adapters
-  updater/       # semver channel checks (manual confirm)
+ core/ # profile engine & dependency graph
+ launcher/ # tray UI & game detection
+ plugins/ # optional game-specific adapters
+ updater/ # semver channel checks (manual confirm)
 ```
 
 ## Roadmap
@@ -82,13 +82,13 @@ src/
 
 ## FAQ
 
-**Is this open source?**  
+**Is this open source?** 
 Source snapshots will be published incrementally; the installer on this page is the supported Windows build.
 
-**Does it modify game files?**  
+**Does it modify game files?** 
 It manages separate mod folders and launch profiles — vanilla game files stay untouched unless you opt in.
 
-**Anti-cheat safe?**  
+**Anti-cheat safe?** 
 Client-side mod managers for single-player / private servers only. Do not use with competitive anti-cheat titles.
 
 ## Contributing
